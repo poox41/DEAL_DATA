@@ -1,0 +1,16 @@
+{
+  "job_id": "ASRJOB_455dbfbf4c504db9",
+  "status": "failed",
+  "progress": 1.0,
+  "created_at": 1777255070.091022,
+  "updated_at": 1777255107.468647,
+  "error": "LLM script failed with exit code 1. Debug files: D:\\桌面\\blue_dot\\BEAT陪练\\deal_data\\data\\tmp\\ASRJOB_455dbfbf4c504db9\\debug. Detail: Traceback (most recent call last):\n  File \"D:\\桌面\\blue_dot\\BEAT陪练\\deal_data\\services\\asr_to_llm_service.py\", line 11, in <module>\n    from llm_api import chat_completions, LLMConfig\nModuleNotFoundError: No module named 'llm_api'",
+  "input": {
+    "filename": "中国青年.mp4",
+    "stored_path": "D:\\桌面\\blue_dot\\BEAT陪练\\deal_data\\data\\uploads\\ASRJOB_455dbfbf4c504db9.mp4",
+    "min_k": 6,
+    "max_k": 9,
+    "chunk_s": 25.0
+  },
+  "result_file": ""
+}

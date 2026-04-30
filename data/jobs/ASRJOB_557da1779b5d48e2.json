@@ -1,0 +1,16 @@
+{
+  "job_id": "ASRJOB_557da1779b5d48e2",
+  "status": "failed",
+  "progress": 1.0,
+  "created_at": 1777108633.0971487,
+  "updated_at": 1777109142.5574708,
+  "error": "CalledProcessError(1, ['D:\\\\桌面\\\\blue_dot\\\\BEAT陪练\\\\deal_data\\\\.venv\\\\Scripts\\\\python.exe', 'D:\\\\桌面\\\\blue_dot\\\\BEAT陪练\\\\deal_data\\\\services\\\\asr_to_llm_service.py', '--in_json', 'D:\\\\桌面\\\\blue_dot\\\\BEAT陪练\\\\deal_data\\\\data\\\\asr\\\\ASRJOB_557da1779b5d48e2.asr.json', '--out_dir', 'D:\\\\桌面\\\\blue_dot\\\\BEAT陪练\\\\deal_data\\\\data\\\\tmp\\\\ASRJOB_557da1779b5d48e2\\\\jump', '--min_k', '6', '--max_k', '9', '--chunk_s', '25.0', '--suffix', '.jump.json', '--model', 'Qwen/Qwen3-32B', '--base_url', 'http://183.95.195.121:31439/qwen3-32b/v1', '--api_key', 'sk-50f1809932d54d958040350ac90bec60'])",
+  "input": {
+    "filename": "陪练操作演示视频.mp4",
+    "stored_path": "D:\\桌面\\blue_dot\\BEAT陪练\\deal_data\\data\\uploads\\ASRJOB_557da1779b5d48e2.mp4",
+    "min_k": 6,
+    "max_k": 9,
+    "chunk_s": 25.0
+  },
+  "result_file": ""
+}

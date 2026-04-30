@@ -1,0 +1,16 @@
+{
+  "job_id": "ASRJOB_6c2681ecfd304ce2",
+  "status": "succeeded",
+  "progress": 1.0,
+  "created_at": 1777255644.54719,
+  "updated_at": 1777255715.2389104,
+  "error": "",
+  "input": {
+    "filename": "中国青年.mp4",
+    "stored_path": "D:\\桌面\\blue_dot\\BEAT陪练\\deal_data\\data\\uploads\\ASRJOB_6c2681ecfd304ce2.mp4",
+    "min_k": 6,
+    "max_k": 9,
+    "chunk_s": 25.0
+  },
+  "result_file": "D:\\桌面\\blue_dot\\BEAT陪练\\deal_data\\data\\results\\ASRJOB_6c2681ecfd304ce2.jump.json"
+}

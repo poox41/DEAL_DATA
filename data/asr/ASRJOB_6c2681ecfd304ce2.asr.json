@@ -1,0 +1,29 @@
+{
+  "audio": "D:\\桌面\\blue_dot\\BEAT陪练\\deal_data\\data\\tmp\\ASRJOB_6c2681ecfd304ce2\\audio.wav",
+  "language": "zh",
+  "duration": 15.28,
+  "segments": [
+    {
+      "start": 0.53,
+      "end": 15.28,
+      "text": "青年，如初春，如昭日，如百卉之萌动，如利刃之新发于硎，人生最可宝贵之时期。"
+    }
+  ],
+  "backend": {
+    "engine": "faster-whisper",
+    "model": "medium",
+    "device": "cpu",
+    "compute_type": "int8"
+  },
+  "meta": {
+    "segment_count": 1,
+    "avg_segment_len": 37.0
+  },
+  "doc_id": "ASRJOB_6c2681ecfd304ce2",
+  "source_video": "D:\\桌面\\blue_dot\\BEAT陪练\\deal_data\\data\\uploads\\ASRJOB_6c2681ecfd304ce2.mp4",
+  "corrected": true,
+  "correction_info": {
+    "new_terms_added": 0,
+    "message": "文本矫正完成"
+  }
+}

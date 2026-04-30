@@ -1,0 +1,18 @@
+{
+  "audio": "D:\\桌面\\blue_dot\\BEAT陪练\\deal_data\\data\\tmp\\ASRJOB_a5047d51818e4692\\audio.wav",
+  "language": "zh",
+  "duration": 0.0,
+  "segments": [],
+  "backend": {
+    "engine": "faster-whisper",
+    "model": "medium",
+    "device": "cpu",
+    "compute_type": "int8"
+  },
+  "meta": {
+    "segment_count": 0,
+    "avg_segment_len": 0.0
+  },
+  "doc_id": "ASRJOB_a5047d51818e4692",
+  "source_video": "D:\\桌面\\blue_dot\\BEAT陪练\\deal_data\\data\\uploads\\ASRJOB_a5047d51818e4692.mp4"
+}

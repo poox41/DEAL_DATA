@@ -1,0 +1,16 @@
+{
+  "job_id": "ASRJOB_cd25761e5f1f4441",
+  "status": "failed",
+  "progress": 1.0,
+  "created_at": 1777107389.3680725,
+  "updated_at": 1777107389.4838424,
+  "error": "RuntimeError('ffmpeg not found. Please install ffmpeg and ensure it is in PATH.')",
+  "input": {
+    "filename": "睡眠监测系统 2025-03-24 12-29-44.mp4",
+    "stored_path": "D:\\桌面\\blue_dot\\BEAT陪练\\deal_data\\data\\uploads\\ASRJOB_cd25761e5f1f4441.mp4",
+    "min_k": 6,
+    "max_k": 9,
+    "chunk_s": 25.0
+  },
+  "result_file": ""
+}
